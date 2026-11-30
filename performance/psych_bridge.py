@@ -26,7 +26,21 @@ _ENGINE_INSTANCE = None
 
 
 def is_engine_installed() -> bool:
-    return (ENGINE_ROOT / "core" / "engine_api.py").exists() and (DATA_DIR / "questions.json").exists()
+    if not (DATA_DIR / "questions.json").exists():
+        return False
+    if (ENGINE_ROOT / "core" / "engine_api.py").exists():
+        return True
+    if getattr(sys, "frozen", False):
+        root_str = str(ENGINE_ROOT)
+        if root_str not in sys.path:
+            sys.path.insert(0, root_str)
+        try:
+            import core.engine_api  # noqa: F401
+            return True
+        except Exception:
+            traceback.print_exc()
+            return False
+    return False
 
 
 def get_engine():
