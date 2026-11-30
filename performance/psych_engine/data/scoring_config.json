@@ -1,0 +1,132 @@
+{
+  "ipsative_version": "normed_ipsative_v3",
+  "thurstonian_version": "thurstonian_mle_v3",
+  "calibrated_signal_scale": 0.55,
+  "mle_l2_penalty": 0.08,
+  "ipsative_sd": {
+    "FF": 8.735,
+    "FT": 8.67,
+    "QS": 8.697,
+    "IM": 8.806
+  },
+  "ipsative_cutoffs": {
+    "FF": [
+      -13.5,
+      -9.5,
+      -6.0,
+      -2.5,
+      1.0,
+      6.0,
+      11.56,
+      17.022,
+      20.5
+    ],
+    "FT": [
+      -14.0,
+      -10.0,
+      -6.0,
+      -3.0,
+      1.0,
+      5.0,
+      12.0,
+      17.0,
+      20.0
+    ],
+    "QS": [
+      -14.0,
+      -10.0,
+      -6.0,
+      -3.0,
+      1.0,
+      5.5,
+      11.5,
+      16.0,
+      19.506
+    ],
+    "IM": [
+      -14.5,
+      -10.5,
+      -7.0,
+      -3.5,
+      0.5,
+      5.5,
+      11.5,
+      16.0,
+      20.006
+    ]
+  },
+  "thurstonian_cutoffs": {
+    "FF": [
+      -0.7714,
+      -0.5363,
+      -0.3202,
+      -0.1423,
+      0.0544,
+      0.3216,
+      0.6395,
+      0.952,
+      1.1982
+    ],
+    "FT": [
+      -0.7851,
+      -0.5446,
+      -0.3292,
+      -0.1555,
+      0.0565,
+      0.295,
+      0.6353,
+      0.9175,
+      1.1573
+    ],
+    "QS": [
+      -0.7842,
+      -0.5537,
+      -0.342,
+      -0.1595,
+      0.041,
+      0.3214,
+      0.6387,
+      0.9225,
+      1.1507
+    ],
+    "IM": [
+      -0.7745,
+      -0.5656,
+      -0.371,
+      -0.1826,
+      0.0242,
+      0.2818,
+      0.6173,
+      0.8836,
+      1.1322
+    ]
+  },
+  "transition_half_discrepancy_threshold": 5.714,
+  "transition_flat_min_r": 0.15,
+  "severe_contradiction_threshold": -0.25,
+  "calibration_summary": {
+    "simulated_n": 2000,
+    "ipsative_v3": {
+      "retest_r": 0.75,
+      "shift_gt2_pct": 8.15,
+      "no_initiator_pct": 10.05,
+      "single_initiator_pct": 75.7,
+      "dual_initiator_pct": 14.25,
+      "mo_sum_mean": 20.42,
+      "mo_sum_min": 18,
+      "mo_sum_max": 23
+    },
+    "thurstonian_mle_v3": {
+      "retest_r": 0.758,
+      "shift_gt2_pct": 7.62,
+      "no_initiator_pct": 12.65,
+      "single_initiator_pct": 74.7,
+      "dual_initiator_pct": 12.65,
+      "mo_sum_mean": 20.11,
+      "mo_sum_min": 17,
+      "mo_sum_max": 23
+    },
+    "cross_engine_exact_digit_pct": 84.21,
+    "cross_engine_within_1_pct": 100.0
+  }
+}

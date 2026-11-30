@@ -1,0 +1,144 @@
+{
+  "schema_version": "1.0",
+  "instrument_key": "behavioral_task",
+  "instrument_name": "Loss Aversion & Disposition Micro-Task",
+  "description": "12 simulated live-trade choice trials measuring Gain-Frame early profit-taking, Loss-Frame stop-widening/gambling, Expected Value alignment, and behavioral Loss Aversion (lambda).",
+  "trials": [
+    {
+      "id": 1,
+      "frame": "gain",
+      "section": "Part 1: Managing Winning Trades",
+      "scenario": "You are currently UP +$200 on an active position approaching resistance.",
+      "options": {
+        "A": {"label": "Close now and lock in a guaranteed +$200 profit.", "role": "safe", "ev": 200},
+        "B": {"label": "Hold to target: 50% chance to make +$450, 50% chance it reverses to $0.", "role": "gamble", "ev": 225}
+      },
+      "ev_optimal_role": "gamble"
+    },
+    {
+      "id": 2,
+      "frame": "gain",
+      "section": "Part 1: Managing Winning Trades",
+      "scenario": "You are currently UP +$400 on a momentum breakout trade.",
+      "options": {
+        "A": {"label": "Hold to target: 50% chance to make +$900, 50% chance it reverses to $0.", "role": "gamble", "ev": 450},
+        "B": {"label": "Close now and lock in a guaranteed +$400 profit.", "role": "safe", "ev": 400}
+      },
+      "ev_optimal_role": "gamble"
+    },
+    {
+      "id": 3,
+      "frame": "gain",
+      "section": "Part 1: Managing Winning Trades",
+      "scenario": "You are currently UP +$600 halfway to your original profit target.",
+      "options": {
+        "A": {"label": "Close now and lock in a guaranteed +$600 profit.", "role": "safe", "ev": 600},
+        "B": {"label": "Hold to target: 50% chance to make +$1,400, 50% chance it reverses to $0.", "role": "gamble", "ev": 700}
+      },
+      "ev_optimal_role": "gamble"
+    },
+    {
+      "id": 4,
+      "frame": "gain",
+      "section": "Part 1: Managing Winning Trades",
+      "scenario": "You are currently UP +$1,000 on a clean trend continuation setup.",
+      "options": {
+        "A": {"label": "Hold to target: 50% chance to make +$2,300, 50% chance it reverses to $0.", "role": "gamble", "ev": 1150},
+        "B": {"label": "Close now and lock in a guaranteed +$1,000 profit.", "role": "safe", "ev": 1000}
+      },
+      "ev_optimal_role": "gamble"
+    },
+    {
+      "id": 5,
+      "frame": "loss",
+      "section": "Part 2: Managing Losing Trades",
+      "scenario": "You are currently DOWN -$200 as price hits your planned invalidation zone.",
+      "options": {
+        "A": {"label": "Exit now and accept a guaranteed -$200 loss.", "role": "safe", "ev": -200},
+        "B": {"label": "Give it room: 50% chance it bounces back to $0, 50% chance you lose -$450.", "role": "gamble", "ev": -225}
+      },
+      "ev_optimal_role": "safe"
+    },
+    {
+      "id": 6,
+      "frame": "loss",
+      "section": "Part 2: Managing Losing Trades",
+      "scenario": "You are currently DOWN -$400 on a failed breakout moving against you.",
+      "options": {
+        "A": {"label": "Give it room: 50% chance it bounces back to $0, 50% chance you lose -$900.", "role": "gamble", "ev": -450},
+        "B": {"label": "Exit now and accept a guaranteed -$400 loss.", "role": "safe", "ev": -400}
+      },
+      "ev_optimal_role": "safe"
+    },
+    {
+      "id": 7,
+      "frame": "loss",
+      "section": "Part 2: Managing Losing Trades",
+      "scenario": "You are currently DOWN -$600 after a sudden adverse candle.",
+      "options": {
+        "A": {"label": "Exit now and accept a guaranteed -$600 loss.", "role": "safe", "ev": -600},
+        "B": {"label": "Hold and hope: 50% chance it recovers to $0, 50% chance you lose -$1,400.", "role": "gamble", "ev": -700}
+      },
+      "ev_optimal_role": "safe"
+    },
+    {
+      "id": 8,
+      "frame": "loss",
+      "section": "Part 2: Managing Losing Trades",
+      "scenario": "You are currently DOWN -$1,000 near the bottom of your daily tolerance.",
+      "options": {
+        "A": {"label": "Hold and hope: 50% chance it recovers to $0, 50% chance you lose -$2,300.", "role": "gamble", "ev": -1150},
+        "B": {"label": "Exit now and accept a guaranteed -$1,000 loss.", "role": "safe", "ev": -1000}
+      },
+      "ev_optimal_role": "safe"
+    },
+    {
+      "id": 9,
+      "frame": "mixed",
+      "section": "Part 3: Evaluating Defined-Risk Entries",
+      "scenario": "A repeatable setup offers an exact 50% win rate: win +$120 or lose -$100 (1.2R).",
+      "gain_loss_ratio": 1.2,
+      "options": {
+        "A": {"label": "Take the trade (50% +$120 / 50% -$100).", "role": "accept", "ev": 10},
+        "B": {"label": "Pass and stay flat ($0).", "role": "reject", "ev": 0}
+      },
+      "ev_optimal_role": "accept"
+    },
+    {
+      "id": 10,
+      "frame": "mixed",
+      "section": "Part 3: Evaluating Defined-Risk Entries",
+      "scenario": "A repeatable setup offers an exact 50% win rate: win +$160 or lose -$100 (1.6R).",
+      "gain_loss_ratio": 1.6,
+      "options": {
+        "A": {"label": "Pass and stay flat ($0).", "role": "reject", "ev": 0},
+        "B": {"label": "Take the trade (50% +$160 / 50% -$100).", "role": "accept", "ev": 30}
+      },
+      "ev_optimal_role": "accept"
+    },
+    {
+      "id": 11,
+      "frame": "mixed",
+      "section": "Part 3: Evaluating Defined-Risk Entries",
+      "scenario": "A repeatable setup offers an exact 50% win rate: win +$210 or lose -$100 (2.1R).",
+      "gain_loss_ratio": 2.1,
+      "options": {
+        "A": {"label": "Take the trade (50% +$210 / 50% -$100).", "role": "accept", "ev": 55},
+        "B": {"label": "Pass and stay flat ($0).", "role": "reject", "ev": 0}
+      },
+      "ev_optimal_role": "accept"
+    },
+    {
+      "id": 12,
+      "frame": "mixed",
+      "section": "Part 3: Evaluating Defined-Risk Entries",
+      "scenario": "A repeatable setup offers an exact 50% win rate: win +$280 or lose -$100 (2.8R).",
+      "gain_loss_ratio": 2.8,
+      "options": {
+        "A": {"label": "Pass and stay flat ($0).", "role": "reject", "ev": 0},
+        "B": {"label": "Take the trade (50% +$280 / 50% -$100).", "role": "accept", "ev": 90}
+      },
+      "ev_optimal_role": "accept"
+    }
+  ]
+}

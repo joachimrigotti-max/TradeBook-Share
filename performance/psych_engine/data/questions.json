@@ -1,0 +1,707 @@
+{
+  "schema_version": "1.0",
+  "index_name": "Kolbe A Local Replica",
+  "questions": [
+    {
+      "id": 1,
+      "prompt": "If I were solving a difficult problem, I would rely on my:",
+      "options": {
+        "A": "skill",
+        "B": "research",
+        "C": "ability to structure",
+        "D": "experimentation"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "IM",
+          "B": "FF",
+          "C": "FT",
+          "D": "QS"
+        },
+        "item_type": "direct"
+      }
+    },
+    {
+      "id": 2,
+      "prompt": "If I believed something important could be made to help humanity, I would:",
+      "options": {
+        "A": "investigate it",
+        "B": "design it",
+        "C": "sell or promote it",
+        "D": "build it"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "FF",
+          "B": "FT",
+          "C": "QS",
+          "D": "IM"
+        },
+        "item_type": "direct"
+      }
+    },
+    {
+      "id": 3,
+      "prompt": "If I were told to hurry finishing a project, I would:",
+      "options": {
+        "A": "skip to the bottom line",
+        "B": "decide what could be done properly",
+        "C": "work diligently until time was up",
+        "D": "consider craftsmanship most important"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "QS",
+          "B": "FF",
+          "C": "FT",
+          "D": "IM"
+        },
+        "item_type": "direct"
+      }
+    },
+    {
+      "id": 4,
+      "prompt": "If I were trying to get off the hook for something, my arguments would be:",
+      "options": {
+        "A": "consistent",
+        "B": "unique",
+        "C": "detailed",
+        "D": "technical"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "FT",
+          "B": "QS",
+          "C": "FF",
+          "D": "IM"
+        },
+        "item_type": "direct"
+      }
+    },
+    {
+      "id": 5,
+      "prompt": "If I were to win a contest, it would be for:",
+      "options": {
+        "A": "craftsmanship",
+        "B": "neatness",
+        "C": "originality",
+        "D": "being the most realistic"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "IM",
+          "B": "FT",
+          "C": "QS",
+          "D": "FF"
+        },
+        "item_type": "direct"
+      }
+    },
+    {
+      "id": 6,
+      "prompt": "If a task required my best work, I would:",
+      "options": {
+        "A": "double check results",
+        "B": "practice it",
+        "C": "take it on as a challenge",
+        "D": "do adequate research"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "FT",
+          "B": "IM",
+          "C": "QS",
+          "D": "FF"
+        },
+        "item_type": "direct"
+      }
+    },
+    {
+      "id": 7,
+      "prompt": "If I got into trouble, it would be because I:",
+      "options": {
+        "A": "was bored",
+        "B": "couldn't keep my hands off things",
+        "C": "resisted change",
+        "D": "wanted to know too much"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "QS",
+          "B": "IM",
+          "C": "FT",
+          "D": "FF"
+        },
+        "item_type": "shadow_trait"
+      }
+    },
+    {
+      "id": 8,
+      "prompt": "If I were deciding whether to use a new method, I would consider its:",
+      "options": {
+        "A": "practicality",
+        "B": "clarity",
+        "C": "impact",
+        "D": "durability"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "FF",
+          "B": "FT",
+          "C": "QS",
+          "D": "IM"
+        },
+        "item_type": "direct"
+      }
+    },
+    {
+      "id": 9,
+      "prompt": "If I were working as a member of a group, I would:",
+      "options": {
+        "A": "tackle physical tasks",
+        "B": "have lots of ideas",
+        "C": "be efficient",
+        "D": "outline goals and objectives"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "IM",
+          "B": "QS",
+          "C": "FT",
+          "D": "FF"
+        },
+        "item_type": "direct"
+      }
+    },
+    {
+      "id": 10,
+      "prompt": "If I had my choice, I would work for:",
+      "options": {
+        "A": "security",
+        "B": "upgraded equipment",
+        "C": "commissions",
+        "D": "a significant title"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "FT",
+          "B": "IM",
+          "C": "QS",
+          "D": "FF"
+        },
+        "item_type": "direct"
+      }
+    },
+    {
+      "id": 11,
+      "prompt": "If I can, I avoid:",
+      "options": {
+        "A": "guessing",
+        "B": "discussions",
+        "C": "machinery",
+        "D": "interruptions"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "FF",
+          "B": "IM",
+          "C": "QS",
+          "D": "FT"
+        },
+        "avoidance_item": true,
+        "item_type": "avoidance",
+        "option_effects": {
+          "A": {
+            "FF": 0.5,
+            "QS": -0.5
+          },
+          "B": {
+            "FF": -0.5,
+            "IM": 0.5
+          },
+          "C": {
+            "IM": -1.0
+          },
+          "D": {
+            "FT": 1.0
+          }
+        }
+      }
+    },
+    {
+      "id": 12,
+      "prompt": "If I won a prize for artistic effort, it would be for:",
+      "options": {
+        "A": "neatness and interesting patterns",
+        "B": "realism, perspective or good detail",
+        "C": "good use of color",
+        "D": "model building, sculpture"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "FT",
+          "B": "FF",
+          "C": "QS",
+          "D": "IM"
+        },
+        "item_type": "direct"
+      }
+    },
+    {
+      "id": 13,
+      "prompt": "If I were teased about a characteristic, it would be:",
+      "options": {
+        "A": "touchiness",
+        "B": "impulsiveness",
+        "C": "preciseness",
+        "D": "predictability"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "IM",
+          "B": "QS",
+          "C": "FF",
+          "D": "FT"
+        },
+        "item_type": "shadow_trait"
+      }
+    },
+    {
+      "id": 14,
+      "prompt": "If I were demonstrating my talents, it would be with:",
+      "options": {
+        "A": "writing and data",
+        "B": "diagrams",
+        "C": "speaking",
+        "D": "models"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "FF",
+          "B": "FT",
+          "C": "QS",
+          "D": "IM"
+        },
+        "item_type": "direct"
+      }
+    },
+    {
+      "id": 15,
+      "prompt": "If I were in charge of a project, I would:",
+      "options": {
+        "A": "meet specifications",
+        "B": "use quality materials",
+        "C": "be cost effective",
+        "D": "add my own ideas"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "FF",
+          "B": "IM",
+          "C": "FT",
+          "D": "QS"
+        },
+        "item_type": "direct"
+      }
+    },
+    {
+      "id": 16,
+      "prompt": "If I were working to my greatest potential, my activities would be:",
+      "options": {
+        "A": "varied",
+        "B": "structured",
+        "C": "researched",
+        "D": "demonstrated"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "QS",
+          "B": "FT",
+          "C": "FF",
+          "D": "IM"
+        },
+        "item_type": "direct"
+      }
+    },
+    {
+      "id": 17,
+      "prompt": "If I were setting standards, I would find it important that they be:",
+      "options": {
+        "A": "visible",
+        "B": "uniform",
+        "C": "flexible",
+        "D": "measurable"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "IM",
+          "B": "FT",
+          "C": "QS",
+          "D": "FF"
+        },
+        "item_type": "direct"
+      }
+    },
+    {
+      "id": 18,
+      "prompt": "If I were criticized, it would be for being too:",
+      "options": {
+        "A": "impatient",
+        "B": "sensitive",
+        "C": "structured",
+        "D": "argumentative"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "QS",
+          "B": "IM",
+          "C": "FT",
+          "D": "FF"
+        },
+        "item_type": "shadow_trait"
+      }
+    },
+    {
+      "id": 19,
+      "prompt": "If I were assigned one task, I would begin by:",
+      "options": {
+        "A": "probing",
+        "B": "constructing",
+        "C": "innovating",
+        "D": "planning"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "FF",
+          "B": "IM",
+          "C": "QS",
+          "D": "FT"
+        },
+        "item_type": "direct"
+      }
+    },
+    {
+      "id": 20,
+      "prompt": "If I were exploring a new object, I would:",
+      "options": {
+        "A": "check how it was made",
+        "B": "approach it systematically",
+        "C": "examine it in detail",
+        "D": "have a strong first impression"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "IM",
+          "B": "FT",
+          "C": "FF",
+          "D": "QS"
+        },
+        "item_type": "direct"
+      }
+    },
+    {
+      "id": 21,
+      "prompt": "If I were explaining an idea, I would be:",
+      "options": {
+        "A": "spontaneous",
+        "B": "methodical",
+        "C": "technical",
+        "D": "thorough"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "QS",
+          "B": "FT",
+          "C": "IM",
+          "D": "FF"
+        },
+        "item_type": "direct"
+      }
+    },
+    {
+      "id": 22,
+      "prompt": "If communicating an idea, I would:",
+      "options": {
+        "A": "provide written proof",
+        "B": "use props",
+        "C": "use imagination",
+        "D": "use charts and graphs"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "FF",
+          "B": "IM",
+          "C": "QS",
+          "D": "FT"
+        },
+        "item_type": "direct"
+      }
+    },
+    {
+      "id": 23,
+      "prompt": "If gathering information, I would:",
+      "options": {
+        "A": "put it in a clear format",
+        "B": "get thorough background material",
+        "C": "seek a variety of unusual sources",
+        "D": "explore physically"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "FT",
+          "B": "FF",
+          "C": "QS",
+          "D": "IM"
+        },
+        "item_type": "direct"
+      }
+    },
+    {
+      "id": 24,
+      "prompt": "If I were describing a place I had visited, I would mention:",
+      "options": {
+        "A": "location or placement",
+        "B": "specifics and details",
+        "C": "quality of equipment and materials",
+        "D": "the general atmosphere"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "FT",
+          "B": "FF",
+          "C": "IM",
+          "D": "QS"
+        },
+        "item_type": "direct"
+      }
+    },
+    {
+      "id": 25,
+      "prompt": "If I earned recognition, it would probably be for:",
+      "options": {
+        "A": "speed and cleverness",
+        "B": "strength and endurance",
+        "C": "dependability and design",
+        "D": "judgment and accuracy"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "QS",
+          "B": "IM",
+          "C": "FT",
+          "D": "FF"
+        },
+        "item_type": "direct"
+      }
+    },
+    {
+      "id": 26,
+      "prompt": "If I were choosing my own work situation, I would:",
+      "options": {
+        "A": "do the work myself",
+        "B": "have others available for brainstorming",
+        "C": "be able to delegate",
+        "D": "have the work flow to me smoothly"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "IM",
+          "B": "QS",
+          "C": "FF",
+          "D": "FT"
+        },
+        "item_type": "direct"
+      }
+    },
+    {
+      "id": 27,
+      "prompt": "If free to be myself, I would get things done by:",
+      "options": {
+        "A": "establishing priorities",
+        "B": "planning ahead",
+        "C": "quality craftsmanship",
+        "D": "taking on challenges"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "FF",
+          "B": "FT",
+          "C": "IM",
+          "D": "QS"
+        },
+        "item_type": "direct"
+      }
+    },
+    {
+      "id": 28,
+      "prompt": "If I were concentrating on a single effort, I would be:",
+      "options": {
+        "A": "efficient",
+        "B": "intuitive",
+        "C": "skillful",
+        "D": "thorough"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "FT",
+          "B": "QS",
+          "C": "IM",
+          "D": "FF"
+        },
+        "item_type": "direct"
+      }
+    },
+    {
+      "id": 29,
+      "prompt": "If I were working on a puzzle, I would try:",
+      "options": {
+        "A": "working against a deadline",
+        "B": "putting physical pieces together",
+        "C": "using my memory for facts",
+        "D": "organizing the options"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "QS",
+          "B": "IM",
+          "C": "FF",
+          "D": "FT"
+        },
+        "item_type": "direct"
+      }
+    },
+    {
+      "id": 30,
+      "prompt": "If I were asked to prove my point, I would:",
+      "options": {
+        "A": "show it in some form",
+        "B": "explain my method",
+        "C": "explain the pros and cons",
+        "D": "explain the benefits"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "IM",
+          "B": "FT",
+          "C": "FF",
+          "D": "QS"
+        },
+        "item_type": "direct"
+      }
+    },
+    {
+      "id": 31,
+      "prompt": "If I could do things my way, they would get done:",
+      "options": {
+        "A": "realistically",
+        "B": "physically",
+        "C": "rapidly",
+        "D": "cautiously"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "FF",
+          "B": "IM",
+          "C": "QS",
+          "D": "FT"
+        },
+        "item_type": "direct"
+      }
+    },
+    {
+      "id": 32,
+      "prompt": "If I were setting up a display, I would:",
+      "options": {
+        "A": "do it in an orderly way",
+        "B": "try clever, unique ways to do it",
+        "C": "find what worked in the past",
+        "D": "set it up personally"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "FT",
+          "B": "QS",
+          "C": "FF",
+          "D": "IM"
+        },
+        "item_type": "direct"
+      }
+    },
+    {
+      "id": 33,
+      "prompt": "If something in the system didn't work, I would:",
+      "options": {
+        "A": "work around it",
+        "B": "repair it",
+        "C": "find out why",
+        "D": "report it"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "QS",
+          "B": "IM",
+          "C": "FF",
+          "D": "FT"
+        },
+        "item_type": "direct"
+      }
+    },
+    {
+      "id": 34,
+      "prompt": "If I were trying something new, I would learn by:",
+      "options": {
+        "A": "taking chances",
+        "B": "practicing",
+        "C": "reading about it",
+        "D": "following examples"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "QS",
+          "B": "IM",
+          "C": "FF",
+          "D": "FT"
+        },
+        "item_type": "direct"
+      }
+    },
+    {
+      "id": 35,
+      "prompt": "If I were sharing results, my method would be:",
+      "options": {
+        "A": "durable",
+        "B": "exacting",
+        "C": "coordinated",
+        "D": "spontaneous"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "IM",
+          "B": "FF",
+          "C": "FT",
+          "D": "QS"
+        },
+        "item_type": "direct"
+      }
+    },
+    {
+      "id": 36,
+      "prompt": "If I ran a business, I would:",
+      "options": {
+        "A": "provide steady performance",
+        "B": "define realistic objectives",
+        "C": "develop new products, or services",
+        "D": "give high quality workmanship"
+      },
+      "tags": {
+        "option_modes": {
+          "A": "FT",
+          "B": "FF",
+          "C": "QS",
+          "D": "IM"
+        },
+        "item_type": "direct"
+      }
+    }
+  ]
+}

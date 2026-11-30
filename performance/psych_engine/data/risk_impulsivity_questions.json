@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "instrument_key": "risk_impulsivity",
+  "instrument_name": "Trader Risk & Impulsivity Screen",
+  "note": "Original 32-item trader-focused diagnostic modeled on 5-pathway impulsivity (UPPS-P) and Gambling vs. Investing Risk Attitude & Perception (DOSPERT) constructs.",
+  "scale_sets": {
+    "agree": [
+      "Strongly Disagree",
+      "Disagree",
+      "Neutral",
+      "Agree",
+      "Strongly Agree"
+    ],
+    "likelihood": [
+      "Extremely Unlikely",
+      "Unlikely",
+      "Not Sure",
+      "Likely",
+      "Extremely Likely"
+    ],
+    "perception": [
+      "Not at All Risky",
+      "Slightly Risky",
+      "Moderately Risky",
+      "Very Risky",
+      "Extremely Risky"
+    ]
+  },
+  "questions": [
+    {"id": 1,  "section": "Part 1: Impulsivity Pathways", "stem": "Rate how accurately this describes you:", "scale": "agree", "subscale": "NU",  "reverse": false, "text": "When I take an unexpected loss or setback, I feel a strong urge to act immediately to make it back."},
+    {"id": 2,  "section": "Part 1: Impulsivity Pathways", "stem": "Rate how accurately this describes you:", "scale": "agree", "subscale": "PU",  "reverse": false, "text": "When I am on a strong winning streak, I tend to take bigger risks than I originally planned."},
+    {"id": 3,  "section": "Part 1: Impulsivity Pathways", "stem": "Rate how accurately this describes you:", "scale": "agree", "subscale": "LPM", "reverse": true,  "text": "I usually think carefully through the downside and exit plan before committing to an action."},
+    {"id": 4,  "section": "Part 1: Impulsivity Pathways", "stem": "Rate how accurately this describes you:", "scale": "agree", "subscale": "LPS", "reverse": true,  "text": "I reliably finish tedious or repetitive routines even when they feel boring."},
+    {"id": 5,  "section": "Part 1: Impulsivity Pathways", "stem": "Rate how accurately this describes you:", "scale": "agree", "subscale": "SS",  "reverse": false, "text": "I enjoy fast-moving, high-volatility situations that give me an adrenaline rush."},
+
+    {"id": 6,  "section": "Part 1: Impulsivity Pathways", "stem": "Rate how accurately this describes you:", "scale": "agree", "subscale": "NU",  "reverse": false, "text": "When I am frustrated or upset, I often make hasty decisions I later regret."},
+    {"id": 7,  "section": "Part 1: Impulsivity Pathways", "stem": "Rate how accurately this describes you:", "scale": "agree", "subscale": "PU",  "reverse": false, "text": "Feeling excited or euphoric makes me bend my normal limits and act more boldly."},
+    {"id": 8,  "section": "Part 1: Impulsivity Pathways", "stem": "Rate how accurately this describes you:", "scale": "agree", "subscale": "LPM", "reverse": false, "text": "I often jump into opportunities on gut feel and figure out the details afterward."},
+    {"id": 9,  "section": "Part 1: Impulsivity Pathways", "stem": "Rate how accurately this describes you:", "scale": "agree", "subscale": "LPS", "reverse": false, "text": "My attention drifts quickly during slow, quiet periods with very little action."},
+    {"id": 10, "section": "Part 1: Impulsivity Pathways", "stem": "Rate how accurately this describes you:", "scale": "agree", "subscale": "SS",  "reverse": true,  "text": "I prefer steady, predictable environments over thrilling, high-stakes uncertainty."},
+
+    {"id": 11, "section": "Part 1: Impulsivity Pathways", "stem": "Rate how accurately this describes you:", "scale": "agree", "subscale": "NU",  "reverse": true,  "text": "Even when I feel stressed after a bad outcome, I can easily pause and stick to my original plan."},
+    {"id": 12, "section": "Part 1: Impulsivity Pathways", "stem": "Rate how accurately this describes you:", "scale": "agree", "subscale": "PU",  "reverse": true,  "text": "Big wins do not change my discipline; I stay just as cautious as I was before."},
+    {"id": 13, "section": "Part 1: Impulsivity Pathways", "stem": "Rate how accurately this describes you:", "scale": "agree", "subscale": "LPM", "reverse": true,  "text": "Before making a significant decision, I verify every step of my checklist."},
+    {"id": 14, "section": "Part 1: Impulsivity Pathways", "stem": "Rate how accurately this describes you:", "scale": "agree", "subscale": "LPS", "reverse": true,  "text": "Once I commit to a long-term process or rule set, I follow it through consistently."},
+    {"id": 15, "section": "Part 1: Impulsivity Pathways", "stem": "Rate how accurately this describes you:", "scale": "agree", "subscale": "SS",  "reverse": false, "text": "I actively seek out intense, exciting challenges even when the outcome is uncertain."},
+
+    {"id": 16, "section": "Part 1: Impulsivity Pathways", "stem": "Rate how accurately this describes you:", "scale": "agree", "subscale": "NU",  "reverse": false, "text": "Negative emotions make it hard for me to hold back from breaking my own rules."},
+    {"id": 17, "section": "Part 1: Impulsivity Pathways", "stem": "Rate how accurately this describes you:", "scale": "agree", "subscale": "PU",  "reverse": false, "text": "When things are going really well, I get carried away and push my luck too far."},
+    {"id": 18, "section": "Part 1: Impulsivity Pathways", "stem": "Rate how accurately this describes you:", "scale": "agree", "subscale": "LPM", "reverse": false, "text": "I frequently act on impulse without calculating the worst-case scenario first."},
+    {"id": 19, "section": "Part 1: Impulsivity Pathways", "stem": "Rate how accurately this describes you:", "scale": "agree", "subscale": "LPS", "reverse": false, "text": "I tend to abandon strategies or habits before giving them enough time to play out."},
+    {"id": 20, "section": "Part 1: Impulsivity Pathways", "stem": "Rate how accurately this describes you:", "scale": "agree", "subscale": "SS",  "reverse": false, "text": "Slow, low-volatility conditions bore me and make me want to force action."},
+
+    {"id": 21, "section": "Part 2: Financial Risk Propensity", "stem": "How likely would you be to engage in the following?", "scale": "likelihood", "subscale": "GR", "reverse": false, "text": "Risking a large chunk of your account on a single unverified hunch or tip for a quick payout."},
+    {"id": 22, "section": "Part 2: Financial Risk Propensity", "stem": "How likely would you be to engage in the following?", "scale": "likelihood", "subscale": "IR", "reverse": false, "text": "Allocating a predefined percentage of capital into a diversified growth portfolio for 5+ years."},
+    {"id": 23, "section": "Part 2: Financial Risk Propensity", "stem": "How likely would you be to engage in the following?", "scale": "likelihood", "subscale": "GR", "reverse": false, "text": "Doubling down on a losing position or bet in hopes of getting back to breakeven quickly."},
+    {"id": 24, "section": "Part 2: Financial Risk Propensity", "stem": "How likely would you be to engage in the following?", "scale": "likelihood", "subscale": "IR", "reverse": false, "text": "Taking a statistically tested, positive-expectancy setup with a hard pre-defined stop-loss."},
+    {"id": 25, "section": "Part 2: Financial Risk Propensity", "stem": "How likely would you be to engage in the following?", "scale": "likelihood", "subscale": "GR", "reverse": false, "text": "Placing high-leverage speculative bets purely for the thrill of a massive short-term return."},
+    {"id": 26, "section": "Part 2: Financial Risk Propensity", "stem": "How likely would you be to engage in the following?", "scale": "likelihood", "subscale": "IR", "reverse": false, "text": "Scaling capital gradually into a thoroughly researched strategy with strict position limits."},
+    {"id": 27, "section": "Part 2: Financial Risk Propensity", "stem": "How likely would you be to engage in the following?", "scale": "likelihood", "subscale": "GR", "reverse": false, "text": "Entering an all-or-nothing event gamble (such as an unhedged news spike) with no defined edge."},
+    {"id": 28, "section": "Part 2: Financial Risk Propensity", "stem": "How likely would you be to engage in the following?", "scale": "likelihood", "subscale": "IR", "reverse": false, "text": "Accepting controlled, pre-calculated drawdowns as normal variance in a systematic edge."},
+
+    {"id": 29, "section": "Part 3: Tail-Risk Perception", "stem": "How risky do you personally perceive this behavior to be?", "scale": "perception", "subscale": "RP", "reverse": false, "text": "Trading with high leverage during major unscheduled news or thin liquidity."},
+    {"id": 30, "section": "Part 3: Tail-Risk Perception", "stem": "How risky do you personally perceive this behavior to be?", "scale": "perception", "subscale": "RP", "reverse": false, "text": "Removing or widening a hard stop-loss on a position moving against you."},
+    {"id": 31, "section": "Part 3: Tail-Risk Perception", "stem": "How risky do you personally perceive this behavior to be?", "scale": "perception", "subscale": "RP", "reverse": false, "text": "Increasing position size significantly right after two consecutive winning trades."},
+    {"id": 32, "section": "Part 3: Tail-Risk Perception", "stem": "How risky do you personally perceive this behavior to be?", "scale": "perception", "subscale": "RP", "reverse": false, "text": "Concentrating more than half of your capital into a single volatile instrument without a hedge."}
+  ]
+}
